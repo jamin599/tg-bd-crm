@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.session
+*.session-journal
+crm.db
+crm.db-shm
+crm.db-wal
+venv/
+.DS_Store
